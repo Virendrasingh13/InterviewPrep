@@ -1,0 +1,27 @@
+Normalization:
+
+Notmalization is a systamatic process to organize data in database to reduce data redendancy and improve data integrity
+It devides large tables into small related tables and establish relationship between them using keys
+
+  1NF - atomic value
+  2NF - no partial dependency
+  3NF - no transitive dependency (non-key attribute depends on another non-key attribute) - 
+        StudentID, StudentName, City, Pincode, State
+
+  Command        	Description	          Rollback possible?
+DELETE	Removes specific rows using WHERE	✅ Yes
+TRUNCATE	Removes all rows, keeps structure	❌ No
+DROP	Deletes entire table structure	❌ No
+
+
+
+What is a View?
+  A view is a virtual table based on the result of an SQL query.
+  It doesn’t store data itself but shows data from one or more tables.
+
+What is ACID property in DBMS?
+  It ensures reliable transactions.
+  A – Atomicity: All or nothing
+  C – Consistency: Keeps database valid
+  I – Isolation: Transactions don’t interfere
+  D – Durability: Data is saved permanently after commit
